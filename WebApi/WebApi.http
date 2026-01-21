@@ -1,6 +1,6 @@
-@WebApi_HostAddress = http://localhost:5215
+@WebApi_HostAddress = http://localhost:44368
 
-GET {{WebApi_HostAddress}}/weatherforecast/
+GET {{WebApi_HostAddress}}/api/NewsApi/CreateNews
 Accept: application/json
 
 ###
