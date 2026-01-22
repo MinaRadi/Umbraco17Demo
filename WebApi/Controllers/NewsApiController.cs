@@ -1,11 +1,14 @@
-using Microsoft.AspNetCore.Http.HttpResults;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Umbraco.Cms.Api.Common.Attributes;
 using Umbraco.Cms.Core.Models;
 using Umbraco.Cms.Core.Services;
+using Umbraco.Cms.Web.Common.Authorization;
 using WebApi.Models;
 
 namespace WebApi.Controllers
 {
+    [MapToApi("news-api-v1")]
     [Route("api/[controller]")]
     [ApiController]
     public class NewsApiController : ControllerBase
@@ -19,7 +22,6 @@ namespace WebApi.Controllers
             _contentTypeService = contentTypeService;
         }
 
-        // Add this GET endpoint for testing
         [HttpGet("getTest")]
         public IActionResult Get()
         {

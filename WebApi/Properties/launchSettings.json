@@ -11,7 +11,8 @@
     "https": {
       "commandName": "Project",
       "launchBrowser": true,
-      "launchUrl": "openapi/v1.json",
+      //"launchUrl": "openapi/v1.json",
+      "launchUrl": "umbraco/swagger",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       },
