@@ -480,3 +480,5 @@ umbraco-package-schema.json
 
 # Media files
 /wwwroot/media/
+/WebApi/umbraco/Data/TEMP/ExamineIndexes
+/WebApi/umbraco/Data/TEMP
