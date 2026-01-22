@@ -2,6 +2,7 @@
 
 builder.Services.AddControllers();
 
+//1
 builder.CreateUmbracoBuilder()
     .AddBackOffice()
     .AddWebsite()
@@ -10,6 +11,8 @@ builder.CreateUmbracoBuilder()
     .Build();
 
 var app = builder.Build();
+
+//2
 await app.BootUmbracoAsync();
 
 app.UseHttpsRedirection();
@@ -18,6 +21,7 @@ app.UseAuthorization();
 
 app.MapControllers();
 
+//3
 app.UseUmbraco()
     .WithMiddleware(u =>
     {
